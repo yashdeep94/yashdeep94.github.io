@@ -45,6 +45,16 @@ export const featured = {
 // ===== OTHER PROJECTS =====
 export const otherProjects = [
   {
+    // Added 2026-12-19, the day the repo went public. It is the only entry here whose code a
+    // reader can open, which is why it leads. ⚠️ The injection numbers are deliberately given as
+    // BOTH results: an output scan that blocks 10 of 10 still lost 4 of 5 attacks that spelled the
+    // secret out one character at a time, and the shipped default scans input only. Quoting the
+    // clean number alone would be false about what actually deploys.
+    name: "LLM serving platform",
+    href: "https://github.com/yashdeep94/llm-serving-platform",
+    line: "vLLM serving an AWQ-quantized Qwen3-14B on one GPU behind a FastAPI gateway built to stay predictable when the GPU runs out: a token bucket that reserves prompt plus requested output and refunds the difference, expiring leases so a crashed gateway cannot leak capacity, and two distinct 429s. Capacity was measured at 389.3 aggregate tokens per second and 4.1 s per request, so 1.96 req/s by Little's Law; driven at 2.3x that for a minute it returned 170 served, 100 refused and zero failures.",
+  },
+  {
     name: "Self-hosted infrastructure",
     href: "/writing/what-i-alert-on",
     line: "A 14-service Docker Compose stack on Ubuntu behind an nginx TLS reverse proxy, with Prometheus, Grafana and Loki for observability, and a default-deny firewall, fail2ban and WireGuard.",
@@ -86,8 +96,8 @@ export const technologies = [
   {
     name: "Cloud & Infrastructure",
     items: [
-      "AWS (Lambda, DynamoDB, S3, SQS, CloudFront, EC2, RDS)",
-      "Serverless", "Terraform", "Docker", "Kubernetes", "Helm",
+      "AWS (Lambda, DynamoDB, S3, SQS, SNS, CloudFront, EC2, RDS)",
+      "Serverless", "Terraform", "AWS CDK", "Docker", "Kubernetes", "Helm",
       "CI/CD", "GitHub Actions", "Linux", "GCP", "Databricks",
       "Prometheus", "Grafana", "Loki", "nginx",
     ],
@@ -95,7 +105,7 @@ export const technologies = [
   {
     name: "AI / ML",
     items: [
-      "PyTorch", "TensorFlow", "RAG", "Fine-Tuning",
+      "PyTorch", "TensorFlow", "RAG", "Fine-Tuning", "vLLM",
       "DDP / FSDP", "SLURM", "Scikit-learn", "Pandas", "NumPy",
     ],
   },
