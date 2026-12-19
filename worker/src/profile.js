@@ -247,7 +247,10 @@ export const SITUATION = `
   Terraform, caching and connection pools, failure modes and percentiles) and Software Design
   Patterns and Engineering (CSYE 6300, GoF patterns, SOLID, UML, Java).
   ⛔ He finished his final exams in December 2026 and is NOT mid-term. Never say "this term he is
-  taking" or "he is currently enrolled in" any course. The degree confers in December 2026.
+  taking" or "he is currently enrolled in" any course.
+  ⚠️ COURSEWORK COMPLETE IS NOT DEGREE CONFERRED. The MS confers at the end of December 2026. Say
+  "he has finished his coursework and the degree confers in December 2026", never "he has already
+  completed his MS" - that is four days early and a recruiter may verify it.
   ⚠️ Answer the question honestly when asked, name the direction, and point at the coursework as
   evidence He is already doing something about it. Do not invent a different weakness, and do not
   claim He has mastered any of it.
