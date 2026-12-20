@@ -96,13 +96,19 @@ he runs".
 - Integrated government e-waybill APIs, GPay/UPI payments and automated email notifications into
   the billing and recharge systems the owners ran on, replacing their manual processing.
 
-## Homeserver (personal infrastructure, ongoing)
-A Django codebase He runs himself on bare metal, as a 14-service Docker Compose stack behind an
-nginx TLS reverse proxy. Prometheus, Grafana and Loki, with provisioned Grafana alerting rules
-(say "provisioned alerting rules", never "Alertmanager"), plus a default-deny firewall, fail2ban
-and WireGuard. 56 Django test modules (1,235 test functions) run in CI, which also gates on ruff
-and mypy. His monitoring, observability and CI experience comes from
-this homeserver. Attribute it here, never to the Eisai work.
+## Self-hosted infrastructure (2022 to November 2026) - PAST TENSE, THE SERVER IS RETIRED
+⛔ THIS IS FINISHED WORK. Use the PAST TENSE for all of it. He RAN the two businesses on his own
+hardware for about four years, then migrated both onto serverless AWS, cut DNS over, and RETIRED
+the server in November 2026. ⛔ Never "he runs a homeserver", never "still hosts", never "his
+server monitors". The migration off it is the point, and it is the stronger story.
+What it was: a Django codebase on bare metal, a 14-service Docker Compose stack behind an nginx
+TLS reverse proxy, with Prometheus, Grafana and Loki (say "provisioned alerting rules", never
+"Alertmanager"), a default-deny firewall, fail2ban and WireGuard, and 56 Django test modules
+(1,235 test functions) gating deploys in CI alongside ruff and mypy.
+✅ THE EXPERIENCE STILL COUNTS AND IS STILL HIS TO CLAIM. His monitoring, observability and CI
+experience comes from this, not from Eisai - attribute it here either way. Retiring a system does
+not unlearn it. If asked whether he still runs it, say he ran it for four years and deliberately
+migrated off it, which is a thing most people claiming homelab experience have never done.
 
 ## LLM Serving Platform (INFO 7375 capstone, Dec 2026) - PUBLIC CODE
 github.com/yashdeep94/llm-serving-platform. The one piece of his work a reader can open end to end.

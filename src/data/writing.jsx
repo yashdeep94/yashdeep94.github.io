@@ -13,7 +13,7 @@ export const writing = [
       {
         h: 'The box',
         p: [
-          'One Ubuntu server, fourteen services under Docker Compose, behind an nginx TLS reverse proxy with certificates renewed automatically. A default-deny firewall, fail2ban, and WireGuard for anything that needs to reach in. GitHub Actions builds images to a registry and the box pulls them. I registered the domains and run their DNS at the registrar.',
+          'One Ubuntu server, fourteen services under Docker Compose, behind an nginx TLS reverse proxy with certificates renewed automatically. A default-deny firewall, fail2ban, and WireGuard for anything that needs to reach in. GitHub Actions built images to a registry and the box pulled them. I registered the domains and still run their DNS at the registrar. I ran this from 2022 until November 2026, when I migrated both businesses onto AWS and retired the server.',
           'It started as a media server. I tried Plex, moved to Jellyfin, and somewhere along the way it became the place two businesses run from, which changed what watching it means.',
         ],
       },
@@ -140,7 +140,7 @@ export const writing = [
       {
         h: 'The system',
         p: [
-          'A cable and internet operator runs on software I wrote and still operate. Staff recharge customer connections, raise bills, track inventory and chase renewals; customers look up what they owe and pay it. It had run for years on Django and MySQL, first on a cheap VPS and then on a Linux server I host myself.',
+          'A cable and internet operator runs on software I wrote and still operate. Staff recharge customer connections, raise bills, track inventory and chase renewals; customers look up what they owe and pay it. It had run for years on Django and MySQL, first on a cheap VPS and then on a Linux server I hosted myself.',
           'In November 2026 I spent a week studying what it would take to move it to AWS. The study was read-only: no code and no infrastructure changed while I did it.',
         ],
       },
@@ -155,7 +155,7 @@ export const writing = [
       {
         h: 'The option I should have taken',
         p: [
-          'The honest baseline was to not migrate. Keep everything at home, put Cloudflare in front of it for DNS and CDN, drop the static IP, and save about ₹1,950 a year, roughly $19, with no rewrite at all. Today the hosting cost is almost entirely that static IP.',
+          'The honest baseline was to not migrate. Keep everything at home, put Cloudflare in front of it for DNS and CDN, drop the static IP, and save about ₹1,950 a year, roughly $19, with no rewrite at all. At the time the hosting cost was almost entirely that static IP.',
           'The whole design had to live inside always-free tiers, because any always-on paid product breaks a budget this size by itself. So the cloud move does not pay for itself. It buys availability and it buys me a serverless system I have actually operated rather than read about. I decided that was worth it, and I think stating that plainly is more useful than inventing a cost argument that the measurements do not support.',
         ],
       },
@@ -164,7 +164,7 @@ export const writing = [
         p: [
           'The study recommended keeping Django whole, running it as a single Lambda behind the AWS Lambda Web Adapter, and putting Postgres on a managed free tier. Least change, least risk, and the existing test suite keeps working.',
           'I built something closer to the design the same document called a 16 to 30 person-week rewrite: Rust services on Lambda, DynamoDB instead of Postgres, keys derived from the list of every read and write the app makes rather than from the entities.',
-          'Two things changed my mind. I did not want a third-party database company in the path of a business that bills people. And because the home server keeps running throughout, a parallel rebuild does not put the business at risk the way an in-place migration would, which is what made the larger option affordable in the first place.',
+          'Two things changed my mind. I did not want a third-party database company in the path of a business that bills people. And because the home server kept running throughout, a parallel rebuild did not put the business at risk the way an in-place migration would have, which is what made the larger option affordable in the first place.',
         ],
       },
       {
@@ -208,7 +208,7 @@ self.client.send_message()
         h: 'What I will not claim',
         p: [
           'The cost estimate is an estimate. It holds only if the background syncs stay off headless Chromium; if they do not, the same design costs roughly twenty times more and leaves the budget. That is the single most important number in the whole study and it is a forecast, not a measurement.',
-          'I have no uptime figure. The system went live this month and the home server is still the fallback, so anyone who tells you three weeks of production is a track record is selling something.',
+          'I have no uptime figure. When I first wrote this the system had been live a few weeks and the home server was still sitting behind it as the fallback, and I said then that nobody should call that a track record. It has since carried both businesses on its own, and I retired the old server in November 2026. I still would not call a few months a track record, but the fallback is gone, which is the part that actually took nerve.',
           'And I have not proved the rewrite was correct, only that it runs. The old system has 1,235 tests against years of real behaviour. The new one has its own, and they are not the same thing.',
         ],
       },

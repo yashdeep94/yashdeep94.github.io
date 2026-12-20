@@ -57,7 +57,7 @@ export const otherProjects = [
   {
     name: "Self-hosted infrastructure",
     href: "/writing/what-i-alert-on",
-    line: "A 14-service Docker Compose stack on Ubuntu behind an nginx TLS reverse proxy, with Prometheus, Grafana and Loki for observability, and a default-deny firewall, fail2ban and WireGuard.",
+    line: "Ran the two businesses on my own hardware from 2022 until I migrated them off in November 2026: a 14-service Docker Compose stack on Ubuntu behind an nginx TLS reverse proxy, with Prometheus, Grafana and Loki for observability, and a default-deny firewall, fail2ban and WireGuard.",
   },
   {
     name: "Parallel video action recognition",
